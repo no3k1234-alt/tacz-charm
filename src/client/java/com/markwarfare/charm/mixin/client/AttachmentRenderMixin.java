@@ -99,6 +99,8 @@ public abstract class AttachmentRenderMixin {
             CharmPhysics.setChain(taqCharm, taqRing, taczcharm$wall);
         }
         CharmLinks.apply(this.bedrockGunModel.getCurrentAttachmentItem().get(this.type), swing);
+        // Item charm: pass the carried item to the charm_item_hold renderer.
+        com.markwarfare.charm.client.ItemCharmRender.begin(this.bedrockGunModel.getCurrentAttachmentItem().get(this.type));
         // Per-gun pivot. Takes effect next frame, since the part position was already used before this render.
         CharmPivots.place(this.bedrockGunModel, CharmOffsets.key(this.bedrockGunModel.getCurrentGunItem()));
         poseStack.pushPose();

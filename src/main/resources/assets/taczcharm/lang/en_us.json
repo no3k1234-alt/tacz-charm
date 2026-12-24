@@ -22,5 +22,6 @@
   "taczcharm.editor.length_0": "Short",
   "taczcharm.editor.length_1": "Normal",
   "taczcharm.editor.length_2": "Long",
-  "taczcharm.editor.length_none": "No charm attached"
+  "taczcharm.editor.length_none": "No charm attached",
+  "taczcharm.item_charm.named": "Item Charm: %s"
 }

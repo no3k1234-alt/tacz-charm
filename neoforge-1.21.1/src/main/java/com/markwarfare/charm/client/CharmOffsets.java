@@ -106,13 +106,13 @@ public final class CharmOffsets {
                 putAll(defaults, GSON.fromJson(new InputStreamReader(in, StandardCharsets.UTF_8), TYPE));
             }
         } catch (IOException | RuntimeException e) {
-            TaczCharm.LOG.warn("참 자리 기본값을 못 읽음: {}", e.toString());
+            TaczCharm.LOG.warn("Could not read the default charm positions: {}", e.toString());
         }
         if (Files.exists(FILE)) {
             try {
                 putAll(mine, GSON.fromJson(Files.readString(FILE, StandardCharsets.UTF_8), TYPE));
             } catch (IOException | RuntimeException e) {
-                TaczCharm.LOG.warn("참 자리 설정을 못 읽음: {}", e.toString());
+                TaczCharm.LOG.warn("Could not read the charm position config: {}", e.toString());
             }
         }
     }
@@ -131,7 +131,7 @@ public final class CharmOffsets {
         try {
             Files.writeString(FILE, GSON.toJson(mine), StandardCharsets.UTF_8);
         } catch (IOException e) {
-            TaczCharm.LOG.warn("참 자리 설정을 못 저장함: {}", e.toString());
+            TaczCharm.LOG.warn("Could not save the charm position config: {}", e.toString());
         }
     }
 }

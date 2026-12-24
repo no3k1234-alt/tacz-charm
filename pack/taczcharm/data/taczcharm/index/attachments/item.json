@@ -1,0 +1,7 @@
+{
+  "name": "taczcharm.attachment.item",
+  "display": "taczcharm:item_display",
+  "data": "taczcharm:item_data",
+  "type": "charm",
+  "sort": 35
+}

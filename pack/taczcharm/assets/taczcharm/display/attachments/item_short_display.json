@@ -1,0 +1,5 @@
+{
+  "slot": "taczcharm:attachment/slot/item",
+  "model": "taczcharm:attachment/item_short_geo",
+  "texture": "taczcharm:attachment/uv/item"
+}

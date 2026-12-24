@@ -22,5 +22,6 @@
   "taczcharm.editor.length_0": "짧은 줄",
   "taczcharm.editor.length_1": "보통",
   "taczcharm.editor.length_2": "긴 줄",
-  "taczcharm.editor.length_none": "참이 안 달려 있어요"
+  "taczcharm.editor.length_none": "참이 안 달려 있어요",
+  "taczcharm.item_charm.named": "아이템 참: %s"
 }

@@ -330,7 +330,7 @@ public final class CharmChain {
         List<Obb> boxes = CharmGeom.modelBoxes(bones, b -> true, new Matrix4d(), 0);
         double[] gy = CharmGeom.gapAround(CharmGeom.scan(boxes, new Vector3d(0, -5, 0), new Vector3d(0, 1, 0)), 5);
         if (gy == null) {
-            TaczCharm.LOG.warn("참 마운트 고리 구멍을 못 찾음 — 예전 값(0.19) 씀");
+            TaczCharm.LOG.warn("Charm mount ring hole not found, using the default radius 0.19");
             return ringRaw = new Ring(new Vector3d(), 0.19, 0.12, false);
         }
         double cy = -5 + (gy[0] + gy[1]) / 2;
@@ -351,7 +351,7 @@ public final class CharmChain {
             }
         }
         ringRaw = new Ring(new Vector3d(cx, cy, cz), r, wz, true);
-        TaczCharm.LOG.debug("참 마운트 고리 잼: 가운데 ({}, {}, {}) 안쪽 반지름 {} 테 앞뒤 {}",
+        TaczCharm.LOG.debug("Charm mount ring: center ({}, {}, {}), inner radius {}, rim depth {}",
                 fmt(cx), fmt(cy), fmt(cz), fmt(r), fmt(wz));
         return ringRaw;
     }

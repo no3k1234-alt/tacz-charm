@@ -25,7 +25,7 @@ import java.io.IOException;
 public final class TaczCharm implements ModInitializer {
     public static final String MOD_ID = "taczcharm";
     public static final String CHARM_NAME = "CHARM";
-    public static final Logger LOG = LoggerFactory.getLogger("총기 참");
+    public static final Logger LOG = LoggerFactory.getLogger("TaczCharm");
 
     private static AttachmentType charm;
 
@@ -58,9 +58,11 @@ public final class TaczCharm implements ModInitializer {
 
     @Override
     public void onInitialize() {
-        LOG.info("참 칸 추가됨: {} (번호 {})", charm().getSerializedName(), charm().ordinal());
+        LOG.info("Charm slot added: {} (ordinal {})", charm().getSerializedName(), charm().ordinal());
         CharmPackExport.run();
+        CustomCharms.run();
         CharmLengthSwap.register();
+        ItemCharm.register();
         // Creative tab listing every charm in the loaded gun packs. Updates when packs are reloaded.
         Registry.register(BuiltInRegistries.CREATIVE_MODE_TAB, ResourceLocation.fromNamespaceAndPath(MOD_ID, "charms"),
                 FabricItemGroup.builder()

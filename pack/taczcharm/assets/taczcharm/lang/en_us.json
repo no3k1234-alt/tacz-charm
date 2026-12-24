@@ -28,5 +28,8 @@
   "taczcharm.attachment.medal_long": "Star Medal (Long Chain)",
   "taczcharm.attachment.creeper": "Creeper Head",
   "taczcharm.attachment.creeper_short": "Creeper Head (Short Chain)",
-  "taczcharm.attachment.creeper_long": "Creeper Head (Long Chain)"
+  "taczcharm.attachment.creeper_long": "Creeper Head (Long Chain)",
+  "taczcharm.attachment.item": "Charm Link",
+  "taczcharm.attachment.item_short": "Charm Link (Short Chain)",
+  "taczcharm.attachment.item_long": "Charm Link (Long Chain)"
 }

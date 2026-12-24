@@ -27,7 +27,7 @@ final class CharmPackExport {
         }
         Path src = mod.findPath(ROOT).orElse(null);
         if (src == null) {
-            TaczCharm.LOG.warn("jar 안에 참 팩이 없음 ({})", ROOT);
+            TaczCharm.LOG.warn("Charm pack missing from the jar ({})", ROOT);
             return;
         }
         Path dst = FabricLoader.getInstance().getGameDir().resolve("tacz").resolve(TaczCharm.MOD_ID);
@@ -49,9 +49,9 @@ final class CharmPackExport {
                 Files.write(out, data);
                 written++;
             }
-            TaczCharm.LOG.info("참 팩 {}: 파일 {}개 중 {}개 새로 씀", dst, total, written);
+            TaczCharm.LOG.info("Charm pack {}: {} files, {} rewritten", dst, total, written);
         } catch (IOException e) {
-            TaczCharm.LOG.error("참 팩 풀기 실패: {}", dst, e);
+            TaczCharm.LOG.error("Could not extract the charm pack to {}", dst, e);
         }
     }
 }

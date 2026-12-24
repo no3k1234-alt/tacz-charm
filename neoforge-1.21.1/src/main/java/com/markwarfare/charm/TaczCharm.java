@@ -28,7 +28,7 @@ import java.io.IOException;
 public final class TaczCharm {
     public static final String MOD_ID = "taczcharm";
     public static final String CHARM_NAME = "CHARM";
-    public static final Logger LOG = LoggerFactory.getLogger("총기 참");
+    public static final Logger LOG = LoggerFactory.getLogger("TaczCharm");
 
     private static AttachmentType charm;
 
@@ -71,7 +71,7 @@ public final class TaczCharm {
     }
 
     public TaczCharm(IEventBus modBus, Dist dist) {
-        LOG.info("참 칸 추가됨: {} (번호 {})", charm().getSerializedName(), charm().ordinal());
+        LOG.info("Charm slot added: {} (ordinal {})", charm().getSerializedName(), charm().ordinal());
         CharmPackExport.run();
         TABS.register(modBus);
         modBus.addListener(CharmLengthSwap::register);

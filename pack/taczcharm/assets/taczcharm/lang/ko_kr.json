@@ -28,5 +28,8 @@
   "taczcharm.attachment.medal_long": "별 메달 (긴 줄)",
   "taczcharm.attachment.creeper": "크리퍼 머리",
   "taczcharm.attachment.creeper_short": "크리퍼 머리 (짧은 줄)",
-  "taczcharm.attachment.creeper_long": "크리퍼 머리 (긴 줄)"
+  "taczcharm.attachment.creeper_long": "크리퍼 머리 (긴 줄)",
+  "taczcharm.attachment.item": "참 연결고리",
+  "taczcharm.attachment.item_short": "참 연결고리 (짧은 줄)",
+  "taczcharm.attachment.item_long": "참 연결고리 (긴 줄)"
 }

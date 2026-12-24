@@ -13,6 +13,9 @@ Adds a new **Charm** attachment slot to TACZ guns. Hang a keychain charm on your
 - The mount sits on the scope rail, so charms fit **only guns that can take a scope**. Guns from other gun packs get a charm spot placed automatically
 - Per-gun position tweak with `/charmpos` (or `/참위치`): an in-game editor with buttons and arrow keys
 - Charms are cosmetic: no stat changes
+- **Item charms** (Fabric): craft a **Charm Link** (1 chain above 3 iron nuggets, shown in the recipe book), then put it in a crafting grid with any item. The item hangs from the chain. The item is used up.
+- **Your own models** (Fabric): put Blockbench `.bbmodel` files in the game folder's `charm_models/` and restart. Each file becomes a charm, scaled to fit automatically. Server and players need the same files.
+- Charms in hand, on the ground or in item frames show as a flat item icon (Fabric)
 
 ## Requirements
 | Loader | Minecraft | Also needs |
@@ -44,6 +47,9 @@ TACZ 총의 부착물 칸에 **참(키링)** 칸을 하나 더 넣습니다. 총
 - 마운트가 조준경 레일에 붙기 때문에 **조준경을 달 수 있는 총에만** 달 수 있으며. 다른 총 팩의 총은 자동으로 자리를 잡아 줍니다
 - 총마다 `/참위치`(영어 `/charmpos`) 명령어로 위치 조정 (버튼·방향키 편집 창)
 - 꾸미기 전용: 총 성능은 안 바뀝니다
+- **아이템 참**(패브릭): **참 연결고리**(사슬 1개 아래 철 조각 3개, 레시피 책에 나옴)를 만들고 제작대에 아무 아이템과 같이 넣으면 그 아이템이 줄에 달린 참이 됩니다. 넣은 아이템은 사라집니다.
+- **내 모델 참**(패브릭): 게임 폴더 `charm_models/`에 블록벤치 `.bbmodel` 파일을 넣고 다시 켜면 참이 됩니다. 크기는 자동으로 맞춥니다. 서버와 접속하는 사람 모두 같은 파일이 필요합니다.
+- 손에 든 참·떨어진 참·액자 속 참은 아이템 아이콘 모양으로 보입니다(패브릭)
 
 ### 필요한 것
 - 패브릭 1.21.1: 패브릭 로더 0.16 이상, Fabric API, TACZ Refabricated

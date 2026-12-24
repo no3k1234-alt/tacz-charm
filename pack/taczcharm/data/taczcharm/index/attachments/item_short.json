@@ -1,0 +1,8 @@
+{
+  "name": "taczcharm.attachment.item_short",
+  "display": "taczcharm:item_short_display",
+  "data": "taczcharm:item_short_data",
+  "type": "charm",
+  "sort": 36,
+  "hidden": true
+}
